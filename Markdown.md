@@ -6,6 +6,6 @@
 마크다운은 BSD 오픈 라이언스 기반의 무료 소프트웨어이다.
 
 # 참고
-*[Markdown](http://daringfireball.net/projects/markdown/)
-*[마크다운으로 글을 써보자](http://blog.kalkin7.com/2014/02/10/lets-write-using-markdown/)
-*[놀부의 마크다운 사용법](http://nolboo.github.io/blog/2014/04/15/how-to-use-markdown/)
+* [Markdown](http://daringfireball.net/projects/markdown/)
+* [마크다운으로 글을 써보자](http://blog.kalkin7.com/2014/02/10/lets-write-using-markdown/)
+* [놀부의 마크다운 사용법](http://nolboo.github.io/blog/2014/04/15/how-to-use-markdown/)
