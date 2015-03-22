@@ -1,5 +1,14 @@
-#AWS
+#AWS#
 
+##EC2##
+Instance: LunchMate server 1
 
+##DB##
+DynamoDB
+ 
+##IAM##
+group: admin
+user id: admin
 
-아마존 웹 서비스를 다루는 기술: http://www.pyrasis.com/private/2014/09/30/publish-the-art-of-amazon-web-services-book
+##참고##
+[아마존 웹서비스를 다루는 기술](http://www.pyrasis.com/private/2014/09/30/publish-the-art-of-amazon-web-services-book)
